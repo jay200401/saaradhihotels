@@ -1,0 +1,13 @@
+{
+  "name": "Saaradhi Restaurant",
+  "short_name": "Saaradhi",
+  "description": "Order food, reserve tables, and book banquet halls at Saaradhi Restaurant",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#6B1315",
+  "theme_color": "#6B1315",
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png" }
+  ]
+}
